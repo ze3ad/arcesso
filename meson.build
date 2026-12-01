@@ -1,0 +1,8 @@
+project('arcesso', 'c', version: '0.1.0', default_options: ['warning_level=2','c_std=c11'])
+gtk = dependency('gtk4')
+ls = dependency('gtk4-layer-shell-0')
+gio = dependency('gio-unix-2.0')
+cc = meson.get_compiler('c')
+m = cc.find_library('m', required: false)
+executable('arcesso', 'src/main.c', dependencies: [gtk, ls, gio, m], install: true)
+install_data('assets/arcesso.desktop', install_dir: join_paths(get_option('datadir'), 'applications'))
