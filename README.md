@@ -14,12 +14,11 @@ sudo ninja -C build install
 `~/.config/arcesso/config.lua` (auto-created on first run):
 ```lua
 return {
-  prompt = '❯  ',
-  placeholder = 'Search apps...',
-  font = 'JetBrainsMono Nerd Font 13',
-  width = 680, height = 520, radius = 18, icons = true,
-  bg = 'rgba(20,12,30,0.94)', fg = '#ece3ff',
-  selection = 'rgba(192,132,252,0.18)',
+  prompt = '> ',
+  placeholder = 'Search...',
+  font = 'JetBrainsMono Nerd Font 12',
+  width = 620, height = 460, radius = 14, pad = 18,
+  bg = 'rgba(20,12,30,0.96)', fg = '#ece3ff', selection = 'rgba(192,132,252,0.16)',
   accent = '#c084fc', border = '#3b2a55', muted = '#9c8ab8',
 }
 ```
